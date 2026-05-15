@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mustapha Abdullah (Chu) 👋
 
-<!--
-**ChuKuangren97/ChuKuangren97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Year 2 Electrical & Electronics Engineering student at the University of Ilorin, Nigeria.
+Building toward embedded systems engineering and an MSc in Germany.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Embedded systems fundamentals — C programming, microcontrollers
+- Python tools and automation scripts
+- Exploring open-source AI and LLM integration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- 🎓 [CGPA Simulator](https://github.com/ChuKuangren97/cgpa-simulator) — GPA calculator for Nigerian university students
+- 🤖 [Qwen Cookbook](https://github.com/ChuKuangren97/qwen-cookbook) — Python scripts demonstrating Qwen API capabilities
+
+## Interests
+Embedded Systems · Open-source AI · Geopolitics · Astrophysics
+
+## Connect
+[![Email](https://img.shields.io/badge/Email-Contact-blue)](mailto:chukuangren7@gmail.com)
