@@ -1,4 +1,4 @@
-# Hi, I'm Mustapha Abdullah (Chu) 👋
+# Hi, I'm Mustapha Abdullah (Chu)
 
 Year 2 Electrical & Electronics Engineering student at the University of Ilorin, Nigeria.
 Building toward embedded systems engineering and an MSc in Germany.
@@ -9,8 +9,8 @@ Building toward embedded systems engineering and an MSc in Germany.
 - Exploring open-source AI and LLM integration
 
 ## Projects
-- 🎓 [CGPA Simulator](https://github.com/ChuKuangren97/cgpa-simulator) — GPA calculator for Nigerian university students
-- 🤖 [Qwen Cookbook](https://github.com/ChuKuangren97/qwen-cookbook) — Python scripts demonstrating Qwen API capabilities
+- 🎓 [CGPA Simulator](https://github.com/ChuKuangren97/cgpa-simulator) : GPA calculator for Nigerian university students
+- 🤖 [Qwen Cookbook](https://github.com/ChuKuangren97/qwen-cookbook) : Python scripts demonstrating Qwen API capabilities
 
 ## Interests
 Embedded Systems · Open-source AI · Geopolitics · Astrophysics
