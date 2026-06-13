@@ -13,7 +13,7 @@ Building toward embedded systems engineering and an MSc in Germany.
 - 🤖 [Qwen Cookbook](https://github.com/ChuKuangren97/qwen-cookbook) : Python scripts demonstrating Qwen API capabilities
 
 ## Interests
-Embedded Systems · Open-source AI · Geopolitics · Astrophysics
+Embedded Systems · Open-source AI · Geopolitics
 
 ## Connect
 [![Email](https://img.shields.io/badge/Email-Contact-blue)](mailto:chukuangren7@gmail.com)
