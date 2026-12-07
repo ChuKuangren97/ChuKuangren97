@@ -1,5 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:101D2B,100:14532D&height=210&section=header&text=Mustapha%20Abdullah&fontSize=42&fontColor=F0F5F9&animation=fadeIn&fontAlignY=38&desc=Electrical%20%26%20Electronics%20Engineering%20%7C%20Developer%20%7C%20Builder&descAlignY=60&descSize=14)
-
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:101D2B,100:14532D&height=210&section=header&text=Mustapha%20Abdullah&fontSize=42&fontColor=F0F5F9&animation=fadeIn&fontAlignY=38&desc=Electrical%20and%20Electronics%20Engineering%20%7C%20Developer%20%7C%20Builder&descAlignY=60&descSize=14)
 <div align="center">
 
 ### Engineering student · Developer · Curious builder
